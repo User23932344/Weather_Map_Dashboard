@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Map Dashboard</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div id="map"></div>
+    <div class="weather-panel hidden" id="weather-panel">
+      <h2 id="city-name">Выберите город</h2>
+<div class="weather">
+      <p id="temp"></p>
+      <img src=""  width="20px" height="20px" id="icon"  alt=""/>
+    </div>
+      <p id="status"></p>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <script src="main.js"></script>
+</body>
+</html>
